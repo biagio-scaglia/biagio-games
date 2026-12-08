@@ -185,6 +185,29 @@ a:focus-visible, button:focus-visible, .stage:focus-visible { outline: 3px solid
 .foot img { border-radius: 50%; }
 .foot span:last-child { margin-left: auto; }
 
+/* l'ingresso */
+html.intro-on body { overflow: hidden; }
+html.intro-on body::after { content: ""; position: fixed; inset: 0; z-index: 90; background: var(--bg); }
+.gate { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: var(--bg); cursor: pointer; transition: opacity 0.6s ease 0.3s; }
+.gate .sky { opacity: 0; transition: opacity 1.2s ease; }
+.gate:not(.is-dark) .sky { opacity: 1; }
+.gate-stage { position: relative; display: grid; justify-items: center; gap: 10px; text-align: center; padding: 16px; }
+.gate-moon { position: relative; width: min(62vmin, 460px); aspect-ratio: 1; transform: translateY(45vh) scale(0.55); opacity: 0; transition: transform 1.4s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 1s ease; }
+.gate-moon > img, .gate-moon .eye, .gate-moon .eye img, .gate-moon .lid { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gate-moon .eye, .gate-moon .lid { -webkit-mask-size: 100% 100%; mask-size: 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.gate-moon .lid { background: #f5e6c4; }
+.gate:not(.is-dark) .gate-moon { transform: none; opacity: 1; }
+.gate-name { font-size: clamp(34px, 7vw, 64px); font-weight: 700; color: var(--ink); clip-path: inset(0 100% 0 0); transition: clip-path 0.7s steps(14); }
+.gate-handle { font-size: clamp(16px, 2.4vw, 22px); color: var(--vio); clip-path: inset(0 100% 0 0); transition: clip-path 0.5s steps(16) 0.5s; }
+.gate-name.on, .gate-handle.on { clip-path: inset(0 0 0 0); }
+.gate-enter { margin-top: 18px; min-height: 44px; padding: 0 16px; border: 0; background: none; color: var(--gold); font-size: clamp(18px, 2.4vw, 22px); cursor: pointer; opacity: 0; }
+.gate-enter.on { opacity: 1; animation: gate-blink 1.1s steps(2) infinite; }
+.gate-enter:focus-visible { outline: none; }
+@keyframes gate-blink { 50% { opacity: 0.25; } }
+.gate.is-exit { opacity: 0; pointer-events: none; }
+.gate.is-exit .gate-moon { transform: scale(7); opacity: 0; transition: transform 0.9s cubic-bezier(0.6, 0, 0.8, 0.4), opacity 0.6s ease 0.3s; }
+.gate.is-exit .gate-name, .gate.is-exit .gate-handle, .gate.is-exit .gate-enter { opacity: 0; transition: opacity 0.2s; animation: none; }
+
 @media (max-width: 1000px) {
   .timeline { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .soon-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }

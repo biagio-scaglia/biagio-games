@@ -5,6 +5,7 @@ import ComingSoon from "./components/ComingSoon.jsx";
 import Devlog from "./components/Devlog.jsx";
 import About from "./components/About.jsx";
 import Contact from "./components/Contact.jsx";
+import Intro from "./components/Intro.jsx";
 import { useLang } from "./i18n.jsx";
 import { asset } from "./site.js";
 
@@ -12,6 +13,7 @@ export default function App() {
   const { t } = useLang();
   return (
     <>
+      <Intro />
       <Header />
       <main>
         <Hero />
