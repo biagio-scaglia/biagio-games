@@ -49,15 +49,16 @@ a:focus-visible, button:focus-visible, .stage:focus-visible { outline: 3px solid
 .btn.big { min-height: 52px; padding: 0 22px; font-size: 21px; }
 
 /* barra in alto */
-.top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 8px 18px; flex-wrap: wrap; padding: 8px max(5vw, 16px); background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(6px); border-bottom: 2px solid var(--edge); }
-.brand { display: flex; align-items: center; gap: 10px; margin-right: auto; text-decoration: none; font: 700 21px "Pixelify Sans", monospace; }
+.top { position: sticky; top: 0; z-index: 20; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "brand nav lang"; align-items: center; gap: 8px 18px; padding: 8px max(5vw, 16px); background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(6px); border-bottom: 2px solid var(--edge); }
+.top nav { grid-area: nav; justify-self: end; }
+.brand { grid-area: brand; display: flex; align-items: center; gap: 10px; text-decoration: none; font: 700 21px "Pixelify Sans", monospace; }
 .brand img { border-radius: 50%; }
-.menu { display: flex; flex-wrap: wrap; gap: 2px; list-style: none; margin: 0; padding: 0; }
+.menu { display: flex; gap: 2px; list-style: none; margin: 0; padding: 0; }
 .menu a { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 10px; text-decoration: none; font: 18px "Pixelify Sans", monospace; color: var(--dim); }
 .menu a::before { content: ""; width: 14px; height: 12px; background: var(--heart); clip-path: polygon(0 25%, 25% 0, 50% 25%, 75% 0, 100% 25%, 100% 55%, 50% 100%, 0 55%); opacity: 0; transition: opacity 0.15s; }
 .menu a:hover, .menu a:focus-visible, .menu a.on { color: var(--ink); }
 .menu a:hover::before, .menu a:focus-visible::before, .menu a.on::before { opacity: 1; }
-.lang { display: flex; border: 2px solid var(--edge); border-radius: 3px; }
+.lang { grid-area: lang; display: flex; border: 2px solid var(--edge); border-radius: 3px; }
 .lang a { display: grid; place-items: center; min-height: 40px; min-width: 44px; color: var(--dim); text-decoration: none; font: 16px "Pixelify Sans", monospace; }
 .lang a:hover { color: var(--ink); }
 .lang a[aria-current="page"] { background: var(--vio2); color: var(--ink); }
@@ -213,6 +214,11 @@ html.intro-on body::after { content: ""; position: fixed; inset: 0; z-index: 90;
   .soon-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 900px) {
+  .top { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "brand lang" "nav nav"; row-gap: 4px; padding-bottom: 0; }
+  .top nav { justify-self: stretch; margin-inline: calc(-1 * max(5vw, 16px)); border-top: 1px solid var(--edge); }
+  .menu { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-inline: max(5vw, 16px); }
+  .menu a { justify-content: center; }
+  .menu a { min-height: 42px; }
   .intro, .soon, .save, .head-row { grid-template-columns: minmax(0, 1fr); }
   .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .thumbs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -225,7 +231,13 @@ html.intro-on body::after { content: ""; position: fixed; inset: 0; z-index: 90;
   .moon { order: -1; width: min(78%, 340px); }
 }
 @media (max-width: 600px) {
-  .menu a { font-size: 16px; padding: 0 6px; }
+  .menu { grid-template-columns: repeat(4, auto); justify-content: space-between; padding-inline: 12px; }
+  .menu a { font-size: 15px; padding: 0 2px; }
+  .menu a::before { display: none; }
+  .menu a.on { box-shadow: inset 0 -3px 0 var(--heart); }
+  .brand { font-size: 19px; }
+  .brand img { width: 34px; height: 34px; }
+  .lang a { min-height: 36px; min-width: 40px; }
   .features, .clips, .about, .soon-list, .timeline { grid-template-columns: minmax(0, 1fr); }
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .soon-cards { grid-template-columns: minmax(0, 1fr); }
