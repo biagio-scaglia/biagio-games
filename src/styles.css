@@ -18,3 +18,15 @@
   --heart: #ff5c8a;
   --edge: #3a2858;
 }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 "Atkinson Hyperlegible", system-ui, sans-serif; overflow-x: clip; }
+img { max-width: 100%; height: auto; display: block; image-rendering: pixelated; }
+a { color: var(--ink); }
+h1, h2, h3, h4, .px { font-family: "Pixelify Sans", "Courier New", monospace; font-weight: 600; line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance; margin: 0; }
+h2 { font-size: clamp(34px, 4.6vw, 52px); }
+h3 { font-size: clamp(22px, 2.4vw, 28px); }
+p { margin: 0 0 0.8em; max-width: 66ch; }
+dl, dd { margin: 0; }
+a:focus-visible, button:focus-visible, .stage:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
