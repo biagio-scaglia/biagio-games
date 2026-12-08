@@ -62,3 +62,22 @@ a:focus-visible, button:focus-visible, .stage:focus-visible { outline: 3px solid
 .lang a:hover { color: var(--ink); }
 .lang a[aria-current="page"] { background: var(--vio2); color: var(--ink); }
 
+/* la notte e la luna che guarda */
+.hero { position: relative; overflow: hidden; padding: clamp(32px, 5vw, 64px) max(5vw, 16px) clamp(40px, 6vw, 80px); }
+.sky { position: absolute; inset: 0; width: 100%; height: 100%; image-rendering: pixelated; }
+.hero-in { position: relative; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(16px, 4vw, 48px); align-items: center; min-height: min(70svh, 640px); }
+.handle { color: var(--vio); font-size: 20px; margin-bottom: 14px; }
+.hero h1 { font-size: clamp(48px, 7.4vw, 92px); font-weight: 700; line-height: 0.98; }
+.cls { font-size: clamp(20px, 2.2vw, 26px); color: var(--gold); margin: 16px 0 14px; }
+.hero-p { color: var(--dim); font-size: 18px; max-width: 46ch; }
+.cmds { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.moon { position: relative; width: min(100%, 600px); aspect-ratio: 1; justify-self: center; }
+.moon > img, .moon .eye, .moon .eye img, .moon .lid { position: absolute; inset: 0; width: 100%; height: 100%; }
+.moon .eye, .moon .lid { -webkit-mask-size: 100% 100%; mask-size: 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; mask-mode: alpha; }
+.moon .eye img { transition: transform 0.12s steps(1); }
+.moon .lid { background: #f5e6c4; clip-path: inset(0 0 100% 0); }
+.stats { position: relative; max-width: 1240px; margin: clamp(24px, 4vw, 40px) auto 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.stats > div { padding: 16px 18px; background: color-mix(in srgb, var(--win) 88%, transparent); border: 2px solid var(--edge); border-radius: 4px; }
+.stats dt { font-size: clamp(28px, 3.2vw, 40px); color: var(--gold); white-space: nowrap; }
+.stats dd { color: var(--dim); font-size: 15px; margin-top: 6px; }
+
