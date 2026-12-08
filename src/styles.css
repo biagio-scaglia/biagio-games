@@ -150,3 +150,14 @@ a:focus-visible, button:focus-visible, .stage:focus-visible { outline: 3px solid
 .soon-cards span { color: var(--dim); font-size: 15px; }
 .care { margin: 32px 0 0; color: var(--dim); font-size: 15px; border-left: 3px solid var(--heart); padding-left: 14px; }
 
+/* diario */
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px 20px; }
+.timeline li { position: relative; display: grid; gap: 10px; align-content: start; }
+.timeline .date { font-size: 22px; color: var(--gold); white-space: nowrap; }
+.timeline .dot { display: block; height: 12px; border-top: 3px solid var(--edge); position: relative; }
+.timeline .dot::after { content: ""; position: absolute; left: 0; top: -9px; width: 14px; height: 14px; background: var(--vio); }
+.timeline li.al .dot::after { background: var(--heart); }
+.timeline .game { font-size: 16px; color: var(--vio); }
+.timeline li.al .game { color: var(--heart); }
+.timeline p { color: var(--dim); font-size: 16px; margin: 4px 0 0; }
+
