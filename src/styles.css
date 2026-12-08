@@ -197,3 +197,7 @@ a:focus-visible, button:focus-visible, .stage:focus-visible { outline: 3px solid
   .soon-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .soon-cards figure:first-child { grid-column: 1 / -1; }
 }
+@media (max-width: 700px) {
+  .hero-in { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .moon { order: -1; width: min(78%, 340px); }
+}
