@@ -161,3 +161,11 @@ a:focus-visible, button:focus-visible, .stage:focus-visible { outline: 3px solid
 .timeline li.al .game { color: var(--heart); }
 .timeline p { color: var(--dim); font-size: 16px; margin: 4px 0 0; }
 
+/* chi sono */
+.about { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+.about-logo { width: clamp(140px, 18vw, 216px); border-radius: 50%; box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px var(--edge); }
+.about h2 { margin-bottom: 12px; }
+.about p:not(.lede) { color: var(--dim); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.chips span { padding: 4px 10px; background: var(--win); border: 2px solid var(--edge); border-radius: 3px; font-size: 15px; }
+
