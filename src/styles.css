@@ -1,0 +1,20 @@
+/* VOICE occasion: il sito dei giochi di Biagio, notturno e affettuoso
+   IDEA il menu di pausa di un JRPG sotto la luna che guarda: finestre viola, cursore a cuore, "save your game"
+   PICTURE il logo grande, la luna con l'occhio che segue il cursore e sbatte, in un cielo a pixel dello stesso nero
+   COLOUR il nero viola del logo #110d16, luce di luna #f5e6c4, alone #2e1e46, iride #8a5cc7, oro #ffcc59, cuore #ff5c8a
+   TYPE Pixelify Sans per titoli, numeri e menu + Atkinson Hyperlegible per il testo
+   LAYOUT laptop: testo a sinistra e luna a destra, i numeri in fila sotto; poi Erbalta, Aletheia, diario, chi sono, contatti; telefono: luna sopra, tutto in colonna */
+:root {
+  color-scheme: dark;
+  --bg: #110d16;
+  --bg2: #17111f;
+  --win: #1c1528;
+  --ink: #f5e6c4;
+  --dim: #c4bad8;
+  --vio: #8a5cc7;
+  --vio2: #5c388c;
+  --glow: #2e1e46;
+  --gold: #ffcc59;
+  --heart: #ff5c8a;
+  --edge: #3a2858;
+}
