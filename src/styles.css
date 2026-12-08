@@ -201,3 +201,10 @@ a:focus-visible, button:focus-visible, .stage:focus-visible { outline: 3px solid
   .hero-in { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .moon { order: -1; width: min(78%, 340px); }
 }
+@media (max-width: 600px) {
+  .menu a { font-size: 16px; padding: 0 6px; }
+  .features, .clips, .about, .soon-list, .timeline { grid-template-columns: minmax(0, 1fr); }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .soon-cards { grid-template-columns: minmax(0, 1fr); }
+  .foot span:last-child { margin-left: 0; }
+}
