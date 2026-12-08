@@ -169,3 +169,19 @@ a:focus-visible, button:focus-visible, .stage:focus-visible { outline: 3px solid
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .chips span { padding: 4px 10px; background: var(--win); border: 2px solid var(--edge); border-radius: 3px; font-size: 15px; }
 
+/* contatti */
+.save { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.save h2 { margin-bottom: 12px; }
+.mail { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 18px; }
+.mail code { font-size: 16px; padding: 9px 12px; background: var(--win); border: 2px solid var(--edge); border-radius: 3px; overflow-wrap: anywhere; }
+.slots { display: grid; gap: 12px; }
+.slots a { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 16px; align-items: center; padding: 14px 20px; text-decoration: none; }
+.slots a:hover { border-color: var(--gold); }
+.slots .n { grid-row: span 2; font: 28px "Pixelify Sans", monospace; color: var(--gold); }
+.slots strong { font: 600 20px "Pixelify Sans", monospace; }
+.slots em { font-style: normal; color: var(--dim); font-size: 15px; overflow-wrap: anywhere; }
+
+.foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 24px max(5vw, 16px); border-top: 2px solid var(--edge); color: var(--dim); font-size: 15px; }
+.foot img { border-radius: 50%; }
+.foot span:last-child { margin-left: auto; }
+
