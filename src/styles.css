@@ -187,11 +187,12 @@ a:focus-visible, button:focus-visible, .stage:focus-visible { outline: 3px solid
 .foot span:last-child { margin-left: auto; }
 
 /* Vespera che passeggia in fondo alla pagina (components/Witch.jsx) */
-.witch { --s: 2; position: fixed; left: 0; bottom: 0; z-index: 15; width: calc(72px * var(--s)); height: calc(96px * var(--s)); pointer-events: none; visibility: hidden; }
-.witch-body { position: absolute; inset: 0; background-repeat: no-repeat; background-size: calc(1080px * var(--s)) 100%; background-position: 0 0; image-rendering: pixelated; }
+.witch { position: fixed; left: 0; bottom: 0; z-index: 15; width: 144px; height: 192px; pointer-events: none; visibility: hidden; }
+.witch::before { content: ""; position: absolute; left: 24%; right: 24%; bottom: -1px; height: 10px; background: radial-gradient(closest-side, rgba(0, 0, 0, 0.55), transparent); }
+.witch-body { position: absolute; inset: 0; background-repeat: no-repeat; background-size: 800% 500%; background-position: 0 0; }
 .witch-hit { position: absolute; left: 25%; bottom: 0; width: 50%; height: 92%; padding: 0; border: 0; background: none; cursor: pointer; pointer-events: auto; }
-.witch-hi { position: absolute; left: 50%; bottom: 100%; transform: translateX(-50%); padding: 2px 12px; background: var(--win); border: 3px solid var(--vio); border-radius: 4px; color: var(--ink); font-size: 18px; white-space: nowrap; visibility: hidden; }
-.witch-hi.on { visibility: visible; }
+.witch-hi { position: absolute; left: 50%; bottom: calc(100% - 6px); transform: translate(-50%, 4px); padding: 3px 14px; background: var(--ink); border-radius: 999px; color: var(--bg); font-size: 17px; white-space: nowrap; opacity: 0; transition: opacity 0.2s, transform 0.2s; }
+.witch-hi.on { opacity: 1; transform: translate(-50%, 0); }
 
 /* l'ingresso */
 html.intro-on body { overflow: hidden; }
@@ -236,7 +237,7 @@ html.intro-on body::after { content: ""; position: fixed; inset: 0; z-index: 90;
 @media (max-width: 700px) {
   .hero-in { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .moon { order: -1; width: min(78%, 340px); }
-  .witch { --s: 1; }
+  .witch { width: 87px; height: 116px; }
 }
 @media (max-width: 600px) {
   .menu { grid-template-columns: repeat(4, auto); justify-content: space-between; padding-inline: 12px; }
