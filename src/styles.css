@@ -186,6 +186,13 @@ a:focus-visible, button:focus-visible, .stage:focus-visible { outline: 3px solid
 .foot img { border-radius: 50%; }
 .foot span:last-child { margin-left: auto; }
 
+/* Vespera che passeggia in fondo alla pagina (components/Witch.jsx) */
+.witch { --s: 2; position: fixed; left: 0; bottom: 0; z-index: 15; width: calc(72px * var(--s)); height: calc(96px * var(--s)); pointer-events: none; visibility: hidden; }
+.witch-body { position: absolute; inset: 0; background-repeat: no-repeat; background-size: calc(1080px * var(--s)) 100%; background-position: 0 0; image-rendering: pixelated; }
+.witch-hit { position: absolute; left: 25%; bottom: 0; width: 50%; height: 92%; padding: 0; border: 0; background: none; cursor: pointer; pointer-events: auto; }
+.witch-hi { position: absolute; left: 50%; bottom: 100%; transform: translateX(-50%); padding: 2px 12px; background: var(--win); border: 3px solid var(--vio); border-radius: 4px; color: var(--ink); font-size: 18px; white-space: nowrap; visibility: hidden; }
+.witch-hi.on { visibility: visible; }
+
 /* l'ingresso */
 html.intro-on body { overflow: hidden; }
 html.intro-on body::after { content: ""; position: fixed; inset: 0; z-index: 90; background: var(--bg); }
@@ -229,6 +236,7 @@ html.intro-on body::after { content: ""; position: fixed; inset: 0; z-index: 90;
 @media (max-width: 700px) {
   .hero-in { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .moon { order: -1; width: min(78%, 340px); }
+  .witch { --s: 1; }
 }
 @media (max-width: 600px) {
   .menu { grid-template-columns: repeat(4, auto); justify-content: space-between; padding-inline: 12px; }

@@ -6,6 +6,7 @@ import Devlog from "./components/Devlog.jsx";
 import About from "./components/About.jsx";
 import Contact from "./components/Contact.jsx";
 import Intro from "./components/Intro.jsx";
+import Witch from "./components/Witch.jsx";
 import { useLang } from "./i18n.jsx";
 import { asset } from "./site.js";
 
@@ -28,6 +29,7 @@ export default function App() {
         <span>Biagio Scaglia · Bari</span>
         <span>{t.footer}</span>
       </footer>
+      <Witch />
     </>
   );
 }

@@ -122,6 +122,7 @@ export const content = {
       write: "Email me",
       blog: "My blog",
     },
+    witch: { label: "Say hi to Vespera, the witch", hi: "Hi!" },
     footer: "Drawn in pixels, like the games.",
   },
 
@@ -245,6 +246,7 @@ export const content = {
       write: "Scrivimi",
       blog: "Il mio blog",
     },
+    witch: { label: "Saluta Vespera, la strega", hi: "Ciao!" },
     footer: "Disegnato a pixel, come i giochi.",
   },
 };
