@@ -37,7 +37,8 @@ const jsonLd = (lang) => {
         jobTitle: lang === "it" ? "Sviluppatore di videogiochi e software" : "Game and software developer",
         homeLocation: { "@type": "Place", name: "Bari, Italy" },
         knowsAbout: ["Godot Engine", "GDScript", "Pixel art", "Game development", "RPG", "React", "UX/UI design"],
-        sameAs: [LINKS.github, LINKS.linkedin, LINKS.blog, LINKS.itchProfile, LINKS.portfolio],
+        sameAs: [LINKS.github, LINKS.linkedin, LINKS.blog, LINKS.itchProfile, LINKS.portfolio, LINKS.fiverr],
+        potentialAction: { "@type": "DonateAction", name: "Donate to Biagio Scaglia via PayPal", target: LINKS.paypal },
       },
       {
         "@type": "WebSite",
