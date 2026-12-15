@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useLang } from "../i18n.jsx";
+import { LINKS } from "../site.js";
 
 const MAIL = "biagio.scaglia01@gmail.com";
 
@@ -11,6 +12,8 @@ export default function Contact() {
     ["GitHub", "github.com/biagio-scaglia", "https://github.com/biagio-scaglia"],
     ["LinkedIn", "linkedin.com/in/biagio-scaglia", "https://www.linkedin.com/in/biagio-scaglia"],
     [c.blog, "biagiocyberspace.it", "https://biagiocyberspace.it"],
+    ["Fiverr", "@biagio_scaglia", LINKS.fiverr],
+    [c.donate, "paypal.me/BiagioScaglia", LINKS.paypal],
   ];
 
   const copy = async () => {

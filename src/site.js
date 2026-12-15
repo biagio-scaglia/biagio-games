@@ -8,6 +8,8 @@ export const LINKS = {
   erbaltaRepo: "https://github.com/biagio-scaglia/let-s-learn-godot-",
   github: "https://github.com/biagio-scaglia",
   linkedin: "https://www.linkedin.com/in/biagio-scaglia",
+  fiverr: "https://www.fiverr.com/biagio_scaglia",
+  paypal: "https://paypal.me/BiagioScaglia",
   blog: "https://biagiocyberspace.it",
   portfolio: "https://biagio-scaglia.github.io/",
 };
